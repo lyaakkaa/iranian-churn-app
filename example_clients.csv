@@ -1,0 +1,9 @@
+example,call_failure,complains,subscription_length,charge_amount,seconds_of_use,frequency_of_use,frequency_of_sms,distinct_called_numbers,age_group,tariff_plan,status,age,customer_value,churn
+Churner caught without a complaint (test row 85),6,0,33,0,2930,38,4,14,2,1,2,25,151.56,1
+"Missed ""silent"" churner (test row 34)",12,0,37,1,3050,44,14,18,3,1,1,30,179.76,1
+Test row 0,0,0,36,0,133,2,0,2,3,1,2,30,5.4,1
+Test row 1,15,0,21,4,3338,59,49,26,3,1,1,30,331.88,0
+Test row 2,0,0,30,0,5770,80,0,20,4,1,1,45,146.25,0
+Test row 3,5,0,35,0,6658,72,103,35,2,1,1,25,766.35,0
+Test row 4,4,0,37,0,1475,24,21,26,2,1,2,25,161.955,0
+Test row 5,8,0,36,0,2970,54,184,26,2,1,1,25,964.08,0

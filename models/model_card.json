@@ -1,0 +1,50 @@
+{
+  "full": {
+    "label": "Full model (with complaints and status)",
+    "features": [
+      "call_failure",
+      "frequency_of_use",
+      "frequency_of_sms",
+      "charge_amount",
+      "complains",
+      "tariff_plan",
+      "status",
+      "subscription_length",
+      "age_group",
+      "avg_call_duration",
+      "sms_share",
+      "failure_rate"
+    ],
+    "cv_pr_auc_mean": 0.9424,
+    "cv_pr_auc_std": 0.0255,
+    "test_pr_auc": 0.9492,
+    "threshold": 0.18,
+    "test_recall_churn": 0.899,
+    "test_precision_churn": 0.879,
+    "test_mcc": 0.868
+  },
+  "no_flags": {
+    "label": "No-flags model (set C: usage only)",
+    "features": [
+      "call_failure",
+      "frequency_of_use",
+      "frequency_of_sms",
+      "charge_amount",
+      "tariff_plan",
+      "subscription_length",
+      "avg_call_duration",
+      "sms_share",
+      "failure_rate"
+    ],
+    "cv_pr_auc_mean": 0.8918,
+    "cv_pr_auc_std": 0.0176,
+    "test_pr_auc": 0.8399,
+    "threshold": 0.1,
+    "test_recall_churn": 0.753,
+    "test_precision_churn": 0.684,
+    "test_mcc": 0.662
+  },
+  "versions": {
+    "scikit-learn": "1.9.1"
+  }
+}
